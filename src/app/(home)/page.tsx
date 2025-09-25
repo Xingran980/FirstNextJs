@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import HomeSrc from '/public/images/二次元少女-动漫插画.png';
 import Poster from "@/componments/poster";
 
